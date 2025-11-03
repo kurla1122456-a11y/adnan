@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Vipnagorgialla&display=swap');
+
+body {
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: #fff;
+    font-family: 'Vipnagorgialla', sans-serif;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    font-size: 4rem;
+    text-shadow: 3px 3px 0px #000;
+    margin-bottom: 20px;
+}
+
+#score {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+canvas {
+    background-color: #000;
+    border: 5px solid #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #fff;
+}
+
+#restartBtn {
+    background-color: #ff4757;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    text-transform: uppercase;
+}
+
+#restartBtn:hover {
+    background-color: #e04050;
+}
+
+#gameOver {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #fff;
+}
